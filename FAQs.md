@@ -34,6 +34,7 @@ Make sure you have an active Azure subscription and have [installed and configur
 3. Make sure your local repo is up-to date, if not, run `git pull` to update.
 
 ### Where can I get further help?
-If you continue to experience issues:
+If you continue to experience issues, only with setup or the lab and not related to any challenge specific task:
 - Review the documentation in the repository.
 - Post screenshots and errors in the issue on GitHub describing your problem.
+
